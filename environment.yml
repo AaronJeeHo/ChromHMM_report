@@ -1,0 +1,13 @@
+name: chromhmm
+channels:
+  - conda-forge
+dependencies:
+  - wget
+  - openjdk
+  - unzip
+  - ipykernel
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - plotly
